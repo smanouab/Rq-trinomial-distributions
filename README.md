@@ -1,6 +1,5 @@
-# The Rq-Trinomial Distributions Revisited
-
-**Normalisation, Factorial Moments, Parameter Estimation and Simulation**
+# The Rq-Trinomial Distributions
+**Normalisation, Factorial Moments and Parameter Estimation**
 
 **Authors:** Fridolin Melong and Solym Mawaki Manou-Abi
 
@@ -8,9 +7,9 @@
 
 This repository provides the Python implementation and computational materials accompanying the research paper:
 
-*The Rq-Trinomial Distributions Revisited: Normalisation, Factorial Moments, Parameter Estimation and Simulation.*
+*The Rq-Trinomial Distributions : Normalisation, Factorial Moments and Parameter Estimation.*
 
-We revisit the Rq-binomial and Rq-trinomial distributions of the first and second kinds, together with their negative counterparts, induced by the Rq-deformed quantum algebras of Odzijewicz.
+We study the Rq-binomial and Rq-trinomial distributions of the first and second kinds induced by the Rq-deformed quantum algebras.
 
 The repository provides reproducible implementations of the theoretical results and numerical experiments developed in the paper.
 
